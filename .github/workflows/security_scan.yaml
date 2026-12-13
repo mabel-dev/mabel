@@ -5,11 +5,16 @@
 name: Security Scan
 
 on:
+  # Push on main only: branches are scanned by their pull request, and scanning both ran the
+  # same commit two or three times (Actions minutes, 2026-12-13).
   push:
+    branches: [main]
   pull_request:
   schedule:
     # Minute is sha256("mabel-dev/mabel") mod 60, so the fleet does not all start at once.
-    - cron: '46 5 * * *'
+    # Weekly (Mondays), not daily: every push to main is scanned already; the schedule only
+    # catches CVEs published since, now within a week.
+    - cron: '46 5 * * 1'
 
 permissions: {}
 
