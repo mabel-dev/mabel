@@ -117,7 +117,7 @@ def build(tokens):
                 ts.step()
 
             if open_parentheses != 0:
-                raise InvalidEvaluator("Unbalanced parantheses")
+                raise InvalidEvaluator("Unbalanced parentheses")
 
             token["parameters"] = build(collector)
 

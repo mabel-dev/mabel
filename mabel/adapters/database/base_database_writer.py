@@ -17,8 +17,8 @@ class BaseDatabaseWriter:
         raise NotImplementedError("Database")
 
     def finalize(self):
-        # you can either supply your own finalizer via setting the finalizer paramter
-        # or you can overide the finalizer in your database writer.
+        # you can either supply your own finalizer via setting the finalizer parameter
+        # or you can override the finalizer in your database writer.
         if self.finalizer and not self.finalized:
             self.finalizer(self)
             self.logger.debug("Database Writer Finalizer")

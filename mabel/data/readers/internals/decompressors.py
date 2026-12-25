@@ -35,7 +35,7 @@ def unzip(stream):
     with zipfile.ZipFile(stream, "r") as zip:
         for file_name in zipfile.ZipFile.namelist(zip):
             file = zip.read(file_name)
-            # get the extention of the file(s) in the ZIP and put them
+            # get the extension of the file(s) in the ZIP and put them
             # through a secondary decompressor and parser
             ext = "." + file_name.split(".")[-1]
             if ext in KNOWN_EXTENSIONS:

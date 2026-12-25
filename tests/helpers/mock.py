@@ -11,7 +11,7 @@ class Mock:
         methods. If a method requires a specific result, it can be set using
         the response_dict.
 
-        Paramters:
+        Parameters:
             response_dict: dictionary (optional)
                 Fixed responses to give to method and attributes
             attributes: list (optional)

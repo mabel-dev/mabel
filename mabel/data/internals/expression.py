@@ -116,7 +116,7 @@ class Expression(object):
                 collector.append(self.tokenizer.next())
 
             if open_parentheses != 0:
-                raise InvalidExpression("Unbalanced parantheses")
+                raise InvalidExpression("Unbalanced parentheses")
 
             terminal1 = TreeNode(TOKENS.VARIABLE, "".join(collector))
 
