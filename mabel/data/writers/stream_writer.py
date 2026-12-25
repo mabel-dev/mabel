@@ -49,7 +49,7 @@ class StreamWriter(Writer):
                 pool for inactivity, default is 30 seconds
             writer_pool_capacity: integer (optional)
                 The number of writers to leave in the writers pool before
-                writers are evicted for over capacity, default is 5
+                writers are evicted for over capacity, default is 10
             blob_size: integer (optional)
                 The maximum size of blobs, the default is 32Mb
             inner_writer: BaseWriter (optional)
@@ -94,7 +94,7 @@ class StreamWriter(Writer):
             integer
                 The number of records in the current blob
         """
-        # get the appropritate writer from the pool and append the record
+        # get the appropriate writer from the pool and append the record
         # the writer identity is the base of the path where the partitions
         # are written.
 

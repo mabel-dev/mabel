@@ -49,7 +49,7 @@ class AccessDenied(Exception):
 
 @validate(RULES)
 def Reader(
-    *,  # force all paramters to be keyworded
+    *,  # force all parameters to be keyworded
     select: str = "*",
     dataset: str = "",
     filters: Optional[str] = None,

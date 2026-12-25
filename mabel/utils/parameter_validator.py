@@ -93,7 +93,7 @@ class validate:  # pragma: no cover
                     )
                 has_errors = True
 
-            # check for missing required paramters
+            # check for missing required parameters
             required_parameters = {
                 item.get("name") for item in my_rules if item.get("required")
             }

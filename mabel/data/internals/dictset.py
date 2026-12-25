@@ -331,7 +331,7 @@ class DictSet(object):
 
     def get_items(self, *locations):
         """
-        Get items from the DictSet at a set of indicies, try to find the fastest
+        Get items from the DictSet at a set of indices, try to find the fastest
         way possible to do this.
         """
 

@@ -65,7 +65,7 @@ def _inner_process(func, source_queue, reply_queue):  # pragma: no cover
         # not exhausting memory when we know we should wait
         while reply_queue.full():
             time.sleep(1)
-        # the empty list here is where the list of indicies should go
+        # the empty list here is where the list of indices should go
         reply_queue.put(
             lz4.frame.compress(b"\n".join(map(serialize, func(source, [])))),
             timeout=30,

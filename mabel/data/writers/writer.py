@@ -64,7 +64,7 @@ class Writer:
             partitions = None
         if "{date" in dataset:
             logger.warning(
-                "settting the date partition in the dataset name is being deprecated, use `partitions` instead."
+                "setting the date partition in the dataset name is being deprecated, use `partitions` instead."
             )
             if "{datefolders}" in dataset:
                 logger.warning("Overriding {datefolders} in dataset name")

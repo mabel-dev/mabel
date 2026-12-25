@@ -42,7 +42,7 @@ def empty_list(x):
 
 
 class EXTENSION_TYPE(str, Enum):
-    # labels for the file extentions
+    # labels for the file extensions
     DATA = "DATA"
     CONTROL = "CONTROL"
     INDEX = "INDEX"
@@ -108,7 +108,7 @@ class ParallelReader:
         """
 
         # DNF form is a representation of logical expressions which it is easier
-        # to apply any indicies to - we can convert Expressions to DNF but we can't
+        # to apply any indices to - we can convert Expressions to DNF but we can't
         # convert functions to DNF.
         if isinstance(filters, DnfFilters):
             self.dnf_filter = filters
